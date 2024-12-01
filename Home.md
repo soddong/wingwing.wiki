@@ -1,22 +1,26 @@
-# 🌴 Welcome to the i-don-care wiki!
+# 🌟 Welcome to the WingWing wiki!
+
 ## 1. 소개
-아이 돈 케어는 초등학생 자녀의 경제 관념 확립을 돕는 뱅킹 애플리케이션입니다.   
-부모와 자녀의 계좌 연동을 통해 용돈 관리부터, 소비 패턴 분석, 저축 목표 설정, 미션과 퀴즈까지 다양한 기능을 제공하여 자녀가 어릴 때부터 경제 관념을 체계적으로 배울 수 있도록 돕습니다. 
+**WingWing**은 드론을 활용하여 안전한 귀가를 지원하는 서비스입니다.  
+사용자를 실시간으로 탐지하고, 위험 상황을 모니터링하며, 비상 시 자동으로 신고 및 경고음을 작동시켜 사용자의 안전한 귀가를 돕습니다.  
+WingWing은 드론을 통해 사용자를 추적하며, 워치 및 모바일 애플리케이션을 통해 사용자와 보호자가 드론과 상호작용 합니다.
+
+---
 
 ## 2. 역할
 
 | 카테고리    | 기능                  | 설명                                                         |
 |-------------|-----------------------|--------------------------------------------------------------|
-| Architector   | MSA 설계               | Kafka 및 OpenFeign을 이용한 서비스 간 통신, Gateway를 통한 라우팅, Eureka를 사용한 트래픽 관리 |
-| Backend   | 통합 회원가입/로그인, 본인 인증 구현    | 휴대전화 번호를 PK로 사용하여, 통합 회원가입/로그인, CoolSMS API를 활용한 본인인증 |
-|  | 부모/자녀 관계  | 부모의 요청, 자녀의 응답 상태 관리                 |
-|   | 알림 시스템 구현        | 관계 요청, 저축, 퀘스트, 미션 완료 시 알림 제공                       |
-| Infra   | CI/CD 환경 구축                                    | CI/CD 환경을 구축하여 자동화된 배포 시스템 구현                         |
-|              | 무중단 배포 환경 구축                        | Eureka를 사용하여 Blue/Green 무중단 배포 환경 구축  |
-| Security   | End-to-End RSA 암호화       | RSA 기반의 End-to-End 암호화를 구현하여 데이터 전송 보안 강화         |
-|| JWT 발급 및 검증    | User 서비스에서 JWT 발급, Gateway에서 검증 |
+| **Architect** | 로컬 서버 구축      | 드론과의 데이터 송수신 및 판단 로직을 처리하기 위한 로컬 서버 환경 구성            |
+|  | 외부 실시간 데이터 통신 설계 | 드론-앱 간 실시간 데이터 통신을 위한 WebSocket 설계 및 최적화 |
+|  | 내부 데이터 흐름 설계        | 내부 프로세스 간 통신(ZMQ)을 활용하여 데이터 흐름을 안정적으로 관리 |
+| **Decision**     | 소음 분석 및 위험 감지       | 비명 소리 등을 분석하는 소음 분석 알고리즘을 구현하여 위험 상황을 실시간으로 감지 |
+|     | 사용자 위치 데이터 보정     | 사용자 위치 데이터를 수신하여 칼만 필터를 통해 위치를 보정 |
+| **Drone Control** | 드론 방향 제어       | Stick을 통한 드론 방향 제어 구현 |
+| | RTH(Return-To-Home) 기능 구현 | 드론이 비상 상황이나 명령에 따라 사용자의 위치로 자동 복귀하는 기능 구현 |
 
-## 3. 구현 기록
-* [MSA 패턴 적용기 (feat. Kafka, Openfeign)](https://github.com/soddong/i-don-care/wiki/%EB%A1%9C%EA%B7%B81.-MSA-%ED%8C%A8%ED%84%B4-%EC%A0%81%EC%9A%A9%EA%B8%B0-(feat.-Kafka,-Openfeign)) [작성중]
-* [Gateway 의 역할 1 (feat. Logging)](https://github.com/soddong/i-don-care/wiki/%EB%A1%9C%EA%B7%B82.-Gateway%EC%9D%98-%EC%97%AD%ED%95%A0-1-(feat.-Logging))
-* [Gateway의 역할 2 (feat. JWT)](https://github.com/soddong/i-don-care/wiki/%EB%A1%9C%EA%B7%B83.-Gateway%EC%9D%98-%EC%97%AD%ED%95%A0-2-(feat.-JWT))
+---
+
+## 4. 구현 기록
+* [실시간 데이터 통신 설계 (feat. WebSocket)](https://github.com/soddong/wingwing/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8D%B0%EC%9D%B4%ED%84%%ED%86%B5%EC%8B%A0-%EC%84%A4%EA%B3%wing/wiki/%EC%9C%84%ED%97%98-%ED%8C%90%EB%8B%A8-%EB%B0%8F-%EA%B2%BD%EA%B3%A0-%EC%8B%9C%EC%8A%A4%ED%85%9C) [작성중]
+* [로컬 서버 설계 및 구현](https://github.com/soddong/wingwing/wiki/%EB%A1%9C%EC%BB%AC-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EA%B5%AC%ED%98%84) [작성중]
