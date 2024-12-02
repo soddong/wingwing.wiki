@@ -24,5 +24,7 @@ WingWing은 드론을 통해 사용자를 추적하며, 워치 및 모바일 애
 ---
 
 ## 4. 구현 기록
-* [실시간 데이터 통신 설계 (feat. WebSocket)](https://github.com/soddong/wingwing/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8D%B0%EC%9D%B4%ED%84%%ED%86%B5%EC%8B%A0-%EC%84%A4%EA%B3%wing/wiki/%EC%9C%84%ED%97%98-%ED%8C%90%EB%8B%A8-%EB%B0%8F-%EA%B2%BD%EA%B3%A0-%EC%8B%9C%EC%8A%A4%ED%85%9C) [작성중]
-* [로컬 서버 설계 및 구현](https://github.com/soddong/wingwing/wiki/%EB%A1%9C%EC%BB%AC-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EA%B5%AC%ED%98%84) [작성중]
+* [실시간 데이터 통신 설계 (feat. WebSocket)](https://github.com/soddong/wingwing/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8D%B0%EC%9D%B4%ED%84%%ED%86%B5%EC%8B%A0-%EC%84%A4%EA%B3%wing/wiki/%EC%9C%84%ED%97%98-%ED%8C%90%EB%8B%A8-%EB%B0%8F-%EA%B2%BD%EA%B3%A0-%EC%8B%9C%EC%8A%A4%ED%85%9C) [작성전]
+* [로컬 서버 설계 및 구현](https://github.com/soddong/wingwing/wiki/%EB%A1%9C%EC%BB%AC-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EA%B5%AC%ED%98%84) [작성전]
+* [드론 제어](https://github.com/soddong/wingwing/wiki/%EB%A1%9C%EC%BB%AC-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EA%B5%AC%ED%98%84) [작성전]
+* [비명 판단](https://github.com/soddong/wingwing/wiki/%EB%A1%9C%EC%BB%AC-%EC%84%9C%EB%B2%84-%EC%84%A4%EA%B3%84-%EB%B0%8F-%EA%B5%AC%ED%98%84) [작성전]
